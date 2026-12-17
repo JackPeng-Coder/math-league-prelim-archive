@@ -65,16 +65,16 @@
 |  | B卷 | 真题与评分标准（PDF · 文字版PDF · DOCX · MD） | MD / DOCX / PDF |
 | [2022](archive/2022/README.md) | A1卷 | 参考答案（PDF · DOCX · MD）；参考答案（PDF · DOCX · MD） | MD / DOCX / PDF |
 |  | A2卷 | 参考答案（PDF · DOCX · MD）；参考答案（PDF · DOCX · MD） | MD / DOCX / PDF |
-|  | A卷 | 一试参考答案（PDF · 文字版PDF · DOCX · MD）；加试参考答案（PDF · 文字版PDF · DOCX · MD）；试题（PDF · 文字版PDF · DOCX · MD）；参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
+|  | A卷 | 一试参考答案（PDF · 文字版PDF · DOCX · MD）；加试参考答案（PDF · 文字版PDF · DOCX · MD）；试题（PDF · 文字版PDF · DOCX · MD）；参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
 |  | B1卷 | 参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
-|  | B卷 | 一试参考答案（PDF · 文字版PDF · DOCX · MD）；加试参考答案（PDF · 文字版PDF · DOCX · MD）；试题（PDF · 文字版PDF · DOCX · MD）；参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
+|  | B卷 | 一试参考答案（PDF · 文字版PDF · DOCX · MD）；加试参考答案（PDF · 文字版PDF · DOCX · MD）；试题（PDF · 文字版PDF · DOCX · MD）；参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
 | [2023](archive/2023/README.md) | A卷 | 参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；参考答案（PDF · 文字版PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
 |  | B卷 | 参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
 | [2024](archive/2024/README.md) | A卷 | 参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；参考答案（PDF · 文字版PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
-|  | B卷 | 参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
+|  | B卷 | 参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
 | [2025](archive/2025/README.md) | A卷 | 参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；参考答案（PDF · 文字版PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
 |  | B卷 | 参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；参考答案（PDF · 文字版PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
-| [2026](archive/2026/README.md) | A卷 | 参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
-|  | B卷 | 参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
+| [2026](archive/2026/README.md) | A卷 | 参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
+|  | B卷 | 参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD）；参考答案（PDF · DOCX · MD）；试题（PDF · DOCX · MD） | MD / DOCX / PDF |
 
 各年份详细文件见 `archive/<年份>/README.md`。
