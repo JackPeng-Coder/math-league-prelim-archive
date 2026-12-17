@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="182" height="142" viewBox="-11 -11 182 142" role="img">
+  <g fill="none" stroke="#000000" stroke-width="2">
+    <rect x="0" y="0" width="40" height="40"/>
+    <rect x="40" y="0" width="40" height="40"/>
+    <rect x="40" y="40" width="40" height="40"/>
+    <rect x="120" y="40" width="40" height="40"/>
+    <rect x="0" y="80" width="40" height="40"/>
+    <rect x="40" y="80" width="40" height="40"/>
+    <rect x="80" y="80" width="40" height="40"/>
+    <rect x="120" y="80" width="40" height="40"/>
+  </g>
+  <g font-family="Times New Roman, serif" font-size="22" text-anchor="middle" dominant-baseline="central">
+    <text x="20.0" y="20.0">A</text>
+    <text x="60.0" y="20.0">B</text>
+    <text x="60.0" y="60.0">C</text>
+    <text x="140.0" y="60.0">D</text>
+    <text x="20.0" y="100.0">E</text>
+    <text x="60.0" y="100.0">F</text>
+    <text x="100.0" y="100.0">G</text>
+    <text x="140.0" y="100.0">H</text>
+  </g>
+</svg>
