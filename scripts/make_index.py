@@ -28,6 +28,8 @@ def collect():
         if not re.fullmatch(r"\d{4}", parts[0]):
             continue
         for f in sorted(fn):
+            if f == "README.md":
+                continue
             if f.lower().endswith((".pdf", ".docx", ".md")):
                 years[int(parts[0])].append((rel, f))
     return years
