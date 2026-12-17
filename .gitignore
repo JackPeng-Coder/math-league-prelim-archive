@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+templates/_tmp_pandoc.docx
+.DS_Store
+Thumbs.db
+
