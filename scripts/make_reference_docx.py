@@ -104,7 +104,7 @@ def main():
     for name in ("Body Text", "First Paragraph"):
         st = styles[name]
         style_font(st, "Times New Roman", "宋体", 11.5)
-        set_spacing(st, 0, 5, 1.36, WD_ALIGN_PARAGRAPH.LEFT)
+        set_spacing(st, 0, 2.5, 1.27, WD_ALIGN_PARAGRAPH.LEFT)
     for name in ("Compact", "Block Text"):
         st = styles[name]
         style_font(st, "Times New Roman", "宋体", 11.5)
