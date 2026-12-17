@@ -38,10 +38,21 @@ def main():
                         errors.append(f"empty pdf: {p}")
                 except Exception as e:
                     errors.append(f"bad pdf: {p}: {e}")
+                    d = None
                 stem = os.path.splitext(p)[0]
-                for req in (".docx", ".md"):
-                    if not os.path.exists(stem + req):
-                        errors.append(f"missing {req}: {stem}")
+                if stem.endswith("-文字版"):
+                    # 文字版 PDF：必须存在对应原版 PDF，且自身有可提取文字
+                    base = stem[: -len("-文字版")]
+                    if not os.path.exists(base + ".pdf"):
+                        errors.append(f"text pdf without original pdf: {p}")
+                    if d is not None:
+                        tx = "".join(pg.get_text() for pg in d).strip()
+                        if len(tx) < 100:
+                            errors.append(f"text pdf has no text layer: {p}")
+                else:
+                    for req in (".docx", ".md"):
+                        if not os.path.exists(stem + req):
+                            errors.append(f"missing {req}: {stem}")
             elif ext == "docx":
                 try:
                     z = zipfile.ZipFile(p)

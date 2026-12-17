@@ -42,12 +42,18 @@ def group_items(items):
         stem, ext = os.path.splitext(f)
         ext = ext.lower().lstrip(".")
         groups[rel].setdefault(stem, {})[ext] = rel + "/" + f
+    for rel in groups:
+        stems = groups[rel]
+        for stem in list(stems):
+            if stem.endswith("-文字版") and stem[: -len("-文字版")] in stems:
+                stems[stem[: -len("-文字版")]]["textpdf"] = stems[stem]["pdf"]
+                del stems[stem]
     return groups
 
 
 def badge(formats):
-    names = {"pdf": "PDF", "docx": "DOCX", "md": "MD"}
-    return " · ".join(names[x] for x in ("pdf", "docx", "md") if x in formats)
+    names = {"pdf": "PDF", "textpdf": "文字版PDF", "docx": "DOCX", "md": "MD"}
+    return " · ".join(names[x] for x in ("pdf", "textpdf", "docx", "md") if x in formats)
 
 
 def make_year_readme(year, items):
@@ -65,11 +71,11 @@ def make_year_readme(year, items):
                 # 读取 PDF 页数（避免依赖，仅用文件名链接）
                 note = "原卷 / 排版稿"
             links = []
-            for ext, disp in (("pdf", "PDF"), ("docx", "DOCX"), ("md", "MD")):
+            for ext, disp in (("pdf", "PDF"), ("textpdf", "文字版PDF"), ("docx", "DOCX"), ("md", "MD")):
                 if ext in fm:
                     links.append(f"[{disp}]({rel_link(os.path.join(ARCHIVE, fm[ext]), ydir)})")
             lines.append(f"| {label} | {stem} | {' · '.join(links)} | {note} |")
-    lines += ["", "---", "", "说明：PDF 为可直接打印的试卷/答案；DOCX 与 MD 为对应格式归档。标有“版式保真”的早期文件为原 PDF 的逐页版式保真版本；2023–2026 年一试与加试为重新排版的 MD/DOCX/PDF。", ""]
+    lines += ["", "---", "", "说明：PDF 为可直接打印的试卷/答案（1981–2022 为原版 PDF，2023–2026 为重排 PDF）；DOCX 与 MD 均为**文字版**——2023–2026 年一试/加试为逐题 LaTeX 重排，早期试卷为 PDF 文字层 + OCR 提取的可编辑文字（公式可能失真，精确版式以 PDF 为准）。", ""]
     with open(os.path.join(ydir, "README.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 

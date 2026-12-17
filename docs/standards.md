@@ -38,12 +38,14 @@
 - 加试四道大题使用 `**一、（本题满分 40 分）**` 至 `**四、（本题满分 50 分）**`；
 - 填空横线使用 `\_\_\_\_\_\_\_\_` 或数学下划线；解答题保留分值标注。
 
-## 3. 1981–2022 年原始 PDF 归档规范
+## 3. 1981–2022 年文字版归档规范
 
-- **PDF**：直接保留来源 PDF 的页面内容与字体，按年份 / 卷别复制并命名；
-- **逐页图**：`assets/pages-*/page-XX.jpg`，100 dpi 灰度、JPEG 质量 70，用于版式保真 DOCX 与 MD 预览；
-- **版式保真 DOCX**：A4，页边距 0.5 cm，页脚页码；每页一张原图，宽度 19.8 cm；页间插入分页符；
-- **Markdown**：YAML 元数据 + 逐页原图 + `<details>` 文字层附录；文字层来自 PyMuPDF 自动提取，仅用于检索，公式残损以原图和 PDF 为准。
+- **PDF**：直接保留来源 PDF 的页面内容与字体，按年份 / 卷别复制并命名（原卷对照）；
+- **文字提取**：`scripts/build_text_archive.py` 逐页读取 PDF 文字层；对无可用文字层的扫描页（2010 A、2012 A/B、2017 A/B、2021 各卷、2009 B 等）调用 RapidOCR（120 dpi、中文印刷体识别）补齐；
+- **Markdown（纯文字）**：YAML 元数据 + 按页分节的文字内容，**不包含整页页面图**；每行以硬换行保留，便于对照原卷；
+- **DOCX（可编辑文字）**：由上述 Markdown 经 Pandoc + `templates/reference.docx` 生成，全部为可编辑文本；
+- **文字版 PDF**：将文字版 DOCX 经 Word 导出为 `*-文字版.pdf`，文字可选择、复制、搜索；与同目录原版 PDF 并存（原版 PDF 作为版式权威对照）；
+- **已知限制**：老式 PDF 的分式、根号、上下标在自动提取/OCR 时可能被拆成多行或出现错字；精确版式以同目录原版 PDF 为准，欢迎逐题校对为 LaTeX。
 
 ## 4. 复现步骤
 
@@ -59,8 +61,17 @@ python scripts/make_reference_docx.py
 python scripts/build_content.py
 python scripts/build_content.py 2024 A卷 一试 试题
 
+# 重新生成 1981–2022 年文字版 MD/DOCX（扫描页自动 OCR）
+python scripts/build_text_archive.py
+
+# 导出文字版 PDF（*-文字版.pdf，可与原版 PDF 对照）
+python scripts/build_text_pdfs.py
+
 # 重新生成索引
 python scripts/make_index.py
+
+# 完整性校验
+python scripts/validate_archive.py
 ```
 
 ## 5. 校验建议
